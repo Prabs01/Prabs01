@@ -12,13 +12,13 @@ A curious mind exploring code, data, and systems.
 
 ## 📊 GitHub Statistics
 
-![Prabesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabeshbastola&show_icons=true&theme=tokyonight&hide_border=true)
+![Prabesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prabs01&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabeshbastola&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prabs01&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🌐 Socials
 
-[LinkedIn](https://linkedin.com/in/prabesh-bastola-27707b331) |
-[Email](mailto:prabeshbastola382@gmail.com)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabesh-bastola-27707b331)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:prabeshbastola382@gmail.com)
