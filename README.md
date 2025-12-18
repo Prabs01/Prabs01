@@ -1,16 +1,12 @@
-## Hi there 👋
+💫 About Me:
+Hi 👋, I'm Prabesh Bastola  
+A curious mind exploring code, data, and systems.  
 
-<!--
-**Prabs01/Prabs01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I’m currently turning text into numbers and numbers into meaning
+👯 I’m looking to collaborate on AI / ML and open-source projects  
+🌱 I’m learning by building things from scratch  
+⚡ Fun fact: I enjoy low-level graphics and deep dives into fundamentals  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Socials:
+[LinkedIn](https://linkedin.com/in/prabesh-bastola-27707b331) |
+[Email](mailto:prabeshbastola382@gmail.com) |
